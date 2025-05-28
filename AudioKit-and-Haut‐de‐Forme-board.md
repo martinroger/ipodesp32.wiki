@@ -2,7 +2,7 @@
 
 The ESP32-WROOM and ESP32-WROVER modules have been transformed in audio-specific modules with an integrated codec by Ai-Thinker called the ESP32 A1S. It is now easily found pre-assembled on a nifty audio development board usually called "ESP32 AudioKit", with a few different revisions available on popular Chinese websites.
 
-![ESP32 A1S AudioKit](/img/esp32A1SAudioKit.jpg)
+[[/img/esp32A1SAudioKit.jpg|ESP32 A1S AudioKit]]
 
 The board is quite well made and is supported by another awesome library called [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) that integrates perfectly with [AudioTools](https://github.com/pschatzmann/arduino-audio-tools) and [ESP32-A2DP library](https://github.com/pschatzmann/ESP32-A2DP). Two issues remain with the board however : the DCD pin of the onboard CP2102 UART chip is not easily accessible (and not grounded) and the interface itself is sensitive to fluctuations in the 5V supply of the USB, which I have observed to happen, because of how it is wired. 
 
