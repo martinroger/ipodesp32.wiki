@@ -7,7 +7,7 @@ In order to propose clean and compact, I designed the "A1S Mini Board" which is 
 
 Unfortunately, because the ESP32 A1S module is currently not in production anymore, the board comes without it and requires sourcing and soldering one separately, until I can find a different solution with the PCB supplier. Limited batches may be produced if there is interest !
 
-![A1S Mini board](https://github.com/martinroger/ipodesp32/blob/main/img/a1sMini.png)
+![A1S Mini board](/img/a1sMini.png)
 
 _A render of the A1S Mini board_
 

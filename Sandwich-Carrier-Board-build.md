@@ -13,4 +13,4 @@
 
 
 
-![Sandwich board render](https://github.com/martinroger/ipodesp32/blob/main/img/sandwichBoard.png)
+![Sandwich board render](/img/sandwichBoard.png)
