@@ -1,5 +1,3 @@
-## How to identify compatible Minis
-
 This solution is theoretically compatible with any facelift Mark II Mini, so usually with a manufacturing date after 2009 (varying a bit by market). This encompasses also Countryman minis and might even work on BMW vehicles, but remains untested.
 
 An example of a 2013 post-facelift Mini R56 :
