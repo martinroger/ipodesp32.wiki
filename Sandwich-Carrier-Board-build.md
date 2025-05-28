@@ -13,4 +13,4 @@
 
 
 
-![Sandwich board render](/img/sandwichBoard.png)
+[[/img/sandwichBoard.png|Sandwich board render]]

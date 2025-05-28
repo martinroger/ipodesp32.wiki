@@ -12,11 +12,11 @@ To remedy those hardware shortcomings, two options exist :
 - Combining an LDO breakout board (5V->3V3, recommended 0.8A output and some ESD protection diodes ) such as [the ones based on the ever popular AMS1117-3V3](https://a.co/d/54oFsbZ) or even some switched break-out 3V3 power supplies, as long as their output voltage is relatively "clean", with a CP2102 or CP2104-based USB-UART breakout board **with accessible DCD pin**. A bit of soldering and/or wires is necessary, [correct connections are available on this wiki page.](https://github.com/martinroger/ipodesp32/wiki/AudioKit---floating-LDO-and-UART-interface)
 - Buying/Copying the provided "Haut-de-forme" board (Top-Hat, in French) which essentially integrates a CP2102 UART interface with an LDO in a convenient form factor that mounts quite low on top of the AudioKit board.
 
-![LDO breakout board](/img/LDOBoard.jpg)
+![/img/LDOBoard.jpg|LDO breakout board]]
 
 _A common AMS1117 LDO breakout board_
 
-![Haut de forme board](/img/hautDeForme.png)
+[[/img/hautDeForme.png|Haut de forme board]]
 
 _A render of the Haut de Forme board_
 
